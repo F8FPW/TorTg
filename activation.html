@@ -74,7 +74,8 @@ async function genererCle() {
   const corpsIssue = encodeURIComponent(
     "| Indicatif | Operateur | QTH / Pays | Locator |\n|---|---|---|---|\n| **" + qra + "** | " + op + " | " + qth + " | " + loc + " |\n\n*(Cliquez simplement sur le bouton vert 'Submit new issue' ci-dessous pour apparaitre dans la liste publique des utilisateurs TorTg)*"
   );
-  document.getElementById('lienAnnuaire').href = "https://github.com" + titreIssue).
+  const baseGithub = "https://" + "github.com" + "/F8FPW/TorTg/issues/new";
+  document.getElementById('lienAnnuaire').href = baseGithub + "?title=" + titreIssue + "&body=" + corpsIssue;
   document.getElementById('zoneResultat').style.display = "block";
 }
 </script>
