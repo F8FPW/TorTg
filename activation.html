@@ -62,7 +62,7 @@ async function genererCle() {
   const loc = document.getElementById('loc').value.trim().toUpperCase();
 
   if (!mail || qra.length < 3) {
-    alert("Veuillez saisir une adresse mail valide et un indicatif d'au moins 3 caracteres.");
+    alert("Veuillez saisir une adresse mail valide et un indicatif d'au moins 3 caractères.");
     return;
   }
   const msg = new TextEncoder().encode("TORTG_F8FPW_ADRASEC_2026_SECRET|" + mail + "|" + qra);
