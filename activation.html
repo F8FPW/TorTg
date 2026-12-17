@@ -19,7 +19,7 @@
 <body>
 <div class="carte">
   <h1>Activation du programme TorTg</h1>
-  <p>Renseignez votre adresse mail et votre indicatif principal (<b>QRA 1</b>) pour obtenir votre cle d'activation gratuite :</p>
+  <p>Renseignez votre adresse mail et votre indicatif principal (<b>QRA 1</b>) pour obtenir votre clé d'activation gratuite :</p>
 
   <label>Indicatif radioamateur (QRA 1) :</label>
   <input type="text" id="qra" placeholder="Ex: F8FPW" style="text-transform: uppercase;">
@@ -27,7 +27,7 @@
   <label>Adresse mail :</label>
   <input type="email" id="mail" placeholder="indicatif@domaine.com">
 
-  <label>Prenom / Operateur (optionnel) :</label>
+  <label>Prénom / Opérateur (optionnel) :</label>
   <input type="text" id="op" placeholder="Albert">
 
   <label>QTH / Pays (optionnel) :</label>
@@ -36,13 +36,14 @@
   <label>Locator (optionnel) :</label>
   <input type="text" id="loc" placeholder="JN07WV" style="text-transform: uppercase;">
 
-  <button onclick="genererCle()">Soumettre et generer ma cle</button>
+  <button onclick="genererCle()">Soumettre et générer ma clé</button>
 
   <div class="resultat" id="zoneResultat">
-    <div>Copiez-collez ce code (avec les deux <b>#</b>) dans l'onglet <b>Parametres</b> de TorTg :</div>
+    <div>Copiez-collez ce code (avec les deux <b>#</b>) dans l'onglet <b>Paramètres</b> de TorTg :</div>
     <div class="cle" id="afficheCle"></div><br>
     <a id="lienAnnuaire" class="btn-annuaire" target="_blank">Inscrire ma station dans le tableau public TorTg</a>
   </div>
+
 </div>
 
 <script>
